@@ -1,0 +1,16 @@
+# Source/reference packs are local evidence, not deployable application assets.
+sources/
+
+# Audit exports and production scratch files stay local.
+audits/
+output/
+tmp/
+
+# Rejected visual drafts must never ship to students.
+**/assets/**/rejected/
+
+# Local tooling noise.
+.vercel/
+node_modules/
+*.log
+

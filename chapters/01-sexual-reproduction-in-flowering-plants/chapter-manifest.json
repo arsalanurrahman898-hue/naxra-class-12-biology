@@ -1,0 +1,36 @@
+{
+  "chapterId": "C12B-01",
+  "title": "Sexual Reproduction in Flowering Plants",
+  "releaseStatus": "in-progress",
+  "ncert": {
+    "sourcePdf": "../../sources/ncert/chapter-pdfs/lebo101.pdf",
+    "edition": "NCERT Biology Class XII, Reprint 2026-27",
+    "pageCount": 25,
+    "renderedPageCount": 25,
+    "readerUrl": "./assets/ncert-pages/page-01.webp"
+  },
+  "notes": {
+    "sourceMappedPages": 25,
+    "lineAuditCompletePages": 0,
+    "status": "Each note is page-locked. Full line-by-line completion audit is still pending."
+  },
+  "practice": {
+    "storedPerCompletedPage": 50,
+    "sessionDisplay": "15 total: 5 Level 1 + 5 Level 2 + 5 Level 3",
+    "completedPages": [1, 2, 3, 4, 5, 6, 7, 8],
+    "completePoolCount": 8,
+    "status": "Deterministic local rotation only; remaining pages are intentionally marked authoring-in-progress."
+  },
+  "pyq": {
+    "source": "../../sources/pyq/pw-12-year-biology-pyq.pdf",
+    "visuallyAuditedQuestionPages": [90, 91, 92],
+    "visuallyAuditedAnswerPages": [93, 94],
+    "verifiedItemCount": 48,
+    "excluded": "Explanations numbered 49–59 are visible on answer pages, but their question page is not visible in the supplied scan; they are excluded rather than reconstructed."
+  },
+  "verification": {
+    "practiceAudit": "audits/audit-authored-pages.cjs",
+    "pyqContactSheets": "audits/pyq-contact-sheets/",
+    "lastKnownAudit": "Four complete practice pages, 48 PYQs with visible-source trail."
+  }
+}

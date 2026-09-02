@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 12-ecosystem · page 7
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 12-ecosystem · source page 7 · title: Ecosystem · NCERT page 7
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+ECOSYSTEM Figure 12.3 Energy flow through different trophic levels The important point to note is that the amount of energy decreases at successive trophic levels. When any organism dies it is converted to detritus or dead biomass that serves as an energy source for decomposers. Organisms at each trophic level depend on those at the lower trophic level for their energy demands. Each trophic level has a certain mass of living material at a particular time called as the standing crop. The standing crop is measured as the mass of living organisms (biomass) or the number in a unit area. The biomass of a species is expressed in terms of fresh or dry weight. Measurement of biomass in terms of dry weight is more accurate. Why? The number of trophic levels in the grazing food chain is restricted as the transfer of energy follows 10 per cent law – only 10 per cent of the energy is transferred to each trophic level from the lower trophic level. In nature, it is possible to have so many levels – producer, herbivore, primary carnivore, secondary carnivore in the grazing food chain (Figure 12.3) . Do you think there is any such limitation in a detritus food chain? 12.5 ECOLOGICAL PYRAMIDS You must be familiar with the shape of a pyramid. The base of a pyramid is broad and it narrows towards the apex. One gets a similar shape, whether you express the food or energy relationship between organisms
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

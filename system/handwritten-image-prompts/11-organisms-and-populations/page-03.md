@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 11-organisms-and-populations · page 3
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 11-organisms-and-populations · source page 3 · title: Organisms and Populations · NCERT page 3
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+Our living world is fascinatingly diverse and amazingly complex. We can try to understand its complexity by investigating processes at various levels of biological organisation–macromolecules, cells, tissues, organs, individual organisms, population, communities, ecosystems and biomes. At any level of biological organisation we can ask two types of questions – for example, when we hear the bulbul singing early morning in the garden, we may ask – ‘How does the bird sing?’ Or, ‘Why does the bird sing ?’ The ‘how-type’ questions seek the mechanism behind the process while the ‘why-type’ questions seek the significance of the process. For the first question in our example, the answer might be in terms of the operation of the voice box and the vibrating bone in the bird, whereas for the second question the answer may lie in the bird’s need to communicate with its mate during breeding season. When you observe nature around you with a scientific frame of mind you will certainly come up with many interesting questions of both types - Why are night-blooming flowers generally white? How does the bee know which flower has nectar? Why does cactus have so many thorns? How does the chick spures recognise her own mother ?, and so on. CHAPTER 11 ORGANISMS AND POPULATIONS 11.1 Populations
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

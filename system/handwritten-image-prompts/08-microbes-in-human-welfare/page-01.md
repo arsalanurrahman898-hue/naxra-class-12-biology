@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 08-microbes-in-human-welfare · page 1
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 08-microbes-in-human-welfare · source page 1 · title: Microbes in Human Welfare · NCERT page 1
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+Besides macroscopic plants and animals, microbes are the major components of biological systems on this earth. You have studied about the diversity of living organisms in Class XI. Do you remember which Kingdoms among the living organisms contain micro-organisms? Which are the ones that are only microscopic? Microbes are present everywhere – in soil, water, air, inside our bodies and that of other animals and plants. They are present even at sites where no other life-form could possibly exist–sites such as deep inside the geysers (thermal vents) where the temperature may be as high as 1000C, deep in the soil, under the layers of snow several metres thick, and in highly acidic environments. Microbes are diverse–protozoa, bacteria, fungi and microscopic animal and plant viruses, viroids and also prions that are proteinacious infectious agents. Some of the microbes are shown in Figures 8.1 and 8.2. Microbes like bacteria and many fungi can be grown on nutritive media to form colonies (Figure 8.3), that can be seen with the naked eyes. Such cultures are useful in studies on micro-organisms. CHAPTER 8 MICROBES IN HUMAN WELFARE 8.1 Microbes in Household Products 8.2 Microbes in Industrial Products 8.3 Microbes in Sewage Treatment 8.4 Microbes in Production of Biogas 8.5 Microbes as Biocontrol Agents 8.6 Microbes as Biofertilisers
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

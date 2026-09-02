@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 02-human-reproduction · page 8
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 02-human-reproduction · source page 8 · title: Follicle development and menstrual cycle
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+HUMAN REPRODUCTION secondary oocyte retains bulk of the nutrient rich cytoplasm of the primary oocyte. Can you think of any advantage for this? Does the first polar body born out of first meiotic division divide further or degenerate? At present we are not very certain about this. The tertiary follicle further changes into the mature follicle or Graafian follicle (Figure 2.7). The secondary oocyte forms a new membrane called zona pellucida surrounding it. The Graafian follicle now ruptures to release the secondary oocyte (ovum) from the ovary by the process called ovulation. Can you identify major differences between spermatogenesis and oogenesis? A diagrammatic representation of spermatogenesis and oogenesis is given below (Figure 2.8). Figure 2.7 Diagrammatic Section view of ovary Figure 2.8 Schematic representation of (a) Spermatogenesis; (b) Oogenesis (a) (b) Secondary oocyte 2.4 MENSTRUAL CYCLE The reproductive cycle in the female primates (e.g. monkeys, apes and human beings) is called menstrual cycle. The first menstruation begins at puberty and is called menarche. In human females, menstruation is repeated at an average interval of about 28/29 days, and the cycle of events starting from one menstruation till the next one is called the menstrual cycle. One ovum is released (ovulation) during the middle
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

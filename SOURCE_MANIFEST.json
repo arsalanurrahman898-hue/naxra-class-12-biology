@@ -1,0 +1,33 @@
+{
+  "edition": "NCERT Biology Class XII Reprint 2026-27",
+  "prelims": {"file": "sources/ncert/chapter-pdfs/lebo1ps.pdf", "pages": 12},
+  "ncertArchive": {
+    "file": "sources/ncert/class-12-biology-ncert.zip",
+    "originalDownloadName": "lebo1dd.zip",
+    "sha256": "AC5D6B9C58DDA2BA54954951FFCF706EFDDD8719DA21B79E64F6A37875B0E299",
+    "status": "copied-and-extracted"
+  },
+  "pyqSource": {
+    "file": "sources/pyq/pw-12-year-biology-pyq.pdf",
+    "originalDownloadName": "naxra-pyq-book.pdf",
+    "pages": 166,
+    "sha256": "67737BDD399225BE5ADC99C59D29A90C4BAA159573BA7A59FF03EE210DF6BA4F",
+    "contentMode": "scanned-image",
+    "auditRule": "chapter boundaries and every printed question require visual verification"
+  },
+  "chapters": [
+    {"id":"C12B-01","slug":"01-sexual-reproduction-in-flowering-plants","title":"Sexual Reproduction in Flowering Plants","ncertFile":"sources/ncert/chapter-pdfs/lebo101.pdf","ncertPages":25,"owner":"codex","status":"notes-complete-source-audited-27-sheets"},
+    {"id":"C12B-02","slug":"02-human-reproduction","title":"Human Reproduction","ncertFile":"sources/ncert/chapter-pdfs/lebo102.pdf","ncertPages":15,"owner":"codex","status":"notes-generation-started"},
+    {"id":"C12B-03","slug":"03-reproductive-health","title":"Reproductive Health","ncertFile":"sources/ncert/chapter-pdfs/lebo103.pdf","ncertPages":10,"owner":"codex","status":"verified"},
+    {"id":"C12B-04","slug":"04-principles-of-inheritance-and-variation","title":"Principles of Inheritance and Variation","ncertFile":"sources/ncert/chapter-pdfs/lebo104.pdf","ncertPages":26,"owner":"codex","status":"verified"},
+    {"id":"C12B-05","slug":"05-molecular-basis-of-inheritance","title":"Molecular Basis of Inheritance","ncertFile":"sources/ncert/chapter-pdfs/lebo105.pdf","ncertPages":31,"owner":"codex","status":"verified"},
+    {"id":"C12B-06","slug":"06-evolution","title":"Evolution","ncertFile":"sources/ncert/chapter-pdfs/lebo106.pdf","ncertPages":17,"owner":"codex","status":"verified"},
+    {"id":"C12B-07","slug":"07-human-health-and-disease","title":"Human Health and Disease","ncertFile":"sources/ncert/chapter-pdfs/lebo107.pdf","ncertPages":22,"owner":"codex","status":"verified"},
+    {"id":"C12B-08","slug":"08-microbes-in-human-welfare","title":"Microbes in Human Welfare","ncertFile":"sources/ncert/chapter-pdfs/lebo108.pdf","ncertPages":12,"owner":"codex","status":"verified"},
+    {"id":"C12B-09","slug":"09-biotechnology-principles-and-processes","title":"Biotechnology: Principles and Processes","ncertFile":"sources/ncert/chapter-pdfs/lebo109.pdf","ncertPages":16,"owner":"codex","status":"verified"},
+    {"id":"C12B-10","slug":"10-biotechnology-and-its-applications","title":"Biotechnology and its Applications","ncertFile":"sources/ncert/chapter-pdfs/lebo110.pdf","ncertPages":11,"owner":"codex","status":"verified"},
+    {"id":"C12B-11","slug":"11-organisms-and-populations","title":"Organisms and Populations","ncertFile":"sources/ncert/chapter-pdfs/lebo111.pdf","ncertPages":17,"owner":"codex","status":"verified"},
+    {"id":"C12B-12","slug":"12-ecosystem","title":"Ecosystem","ncertFile":"sources/ncert/chapter-pdfs/lebo112.pdf","ncertPages":11,"owner":"codex","status":"verified"},
+    {"id":"C12B-13","slug":"13-biodiversity-and-conservation","title":"Biodiversity and Conservation","ncertFile":"sources/ncert/chapter-pdfs/lebo113.pdf","ncertPages":13,"owner":"codex","status":"verified"}
+  ]
+}

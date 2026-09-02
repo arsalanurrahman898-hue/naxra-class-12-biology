@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 04-principles-of-inheritance-and-variation · page 1
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 04-principles-of-inheritance-and-variation · source page 1 · title: Genetics, inheritance and variation
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+CHAPTER 4 Have you ever wondered why an elephant always gives birth only to a baby elephant and not some other animal? Or why a mango seed forms only a mango plant and not any other plant? Given that they do, are the offspring identical to their parents? Or do they show differences in some of their characteristics? Have you ever wondered why siblings sometimes look so similar to each other? Or sometimes even so different? These and several related questions are dealt with, scientifically, in a branch of biology known as Genetics. This subject deals with the inheritance, as well as the variation of characters from parents to offspring. Inheritance is the process by which characters are passed on from parent to progeny; it is the basis of heredity. Variation is the degree by which progeny differ from their parents. Humans knew from as early as 8000-1000 B.C. that one of the causes of variation was hidden in sexual reproduction. They exploited the variations that were naturally present in the wild populations of plants and animals to selectively breed and select for organisms that possessed desirable characters. For example, through artificial selection and domestication from ancestral PRINCIPLES OF INHERITANCE AND VARIATION 4.1 Mendel’s Laws of Inheritance 4.2 Inheritance of One Gene 4.3 Inheritance of Two Genes 4.4 Sex Determination 4.5 Mutation 4.6 Genetic Disorders
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

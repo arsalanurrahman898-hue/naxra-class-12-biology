@@ -1,0 +1,10 @@
+/* Precise, PDF-coordinate phrase marks: colours are not decorative bands. */
+.pyq-note-list{margin:16px 0 4px;padding:0;list-style:none;display:grid;gap:10px}
+.pyq-note-list li{padding:10px 12px;border-left:3px solid #3d8b78;background:#f3faf6;color:#24423b;font-weight:650;line-height:1.45}
+.ncert-highlight{mix-blend-mode:multiply!important;opacity:1!important;border:0!important;border-radius:2px!important;box-shadow:none!important}
+.ncert-highlight.mint{background:rgba(83,214,160,.50)!important}
+.ncert-highlight.amber{background:rgba(255,206,71,.54)!important}
+.ncert-highlight.blue{background:rgba(91,176,255,.47)!important}
+.ncert-highlight.rose{background:rgba(246,113,151,.45)!important}
+.pyq-note-list li.mint{border-left-color:#238460}.pyq-note-list li.amber{border-left-color:#bf7d00}.pyq-note-list li.blue{border-left-color:#2479c3}.pyq-note-list li.rose{border-left-color:#bb4769}.pyq-note-list small{display:inline-block;margin-top:5px;color:#596e75}
+.ncert-side-guide{display:grid;gap:7px;margin:0 0 18px;padding:12px;background:#f8fbfa;border:1px solid #bfd2cf;border-radius:12px}.ncert-side-guide header{display:grid;gap:2px}.ncert-side-guide header small{font-size:9px;letter-spacing:.1em;font-weight:850;color:#176853}.ncert-side-guide header b{font-size:14px}.ncert-side-guide article{display:grid;grid-template-columns:8px 1fr;gap:8px;padding:8px 9px;background:#fff;border:1px solid #d8e2e0;border-radius:8px}.ncert-side-guide article i{width:8px;height:100%;min-height:34px;border-radius:4px}.ncert-side-guide article.mint i{background:#53d6a0}.ncert-side-guide article.amber i{background:#ffce47}.ncert-side-guide article.blue i{background:#5bb0ff}.ncert-side-guide article.rose i{background:#f67197}.ncert-side-guide article b{font-size:11px}.ncert-side-guide article p{margin:3px 0 0;color:#526970;font-size:10px;line-height:1.35}.ncert-side-guide>button{border:0;background:transparent;color:#176853;font-size:10px;font-weight:850;text-align:left;cursor:pointer;padding:3px 0}

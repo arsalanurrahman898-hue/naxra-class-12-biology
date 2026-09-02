@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "NAXRA Class 12 Biology Luna Release Policy",
+  "failClosed": true,
+  "studentFacingForbiddenPatterns": [
+    "\\bNCERT\\b",
+    "\\bsource\\s+(point|wording|line|text|fact)\\b",
+    "\\bpage[- ]?\\d+\\s+question\\b",
+    "\\bcopied\\s+accurately\\b",
+    "\\bexact\\s+(statement|wording)\\b",
+    "\\bretrieval\\s+variation\\b",
+    "the page states the opposite relationship",
+    "the page applies this claim only to an unrelated case",
+    "this option adds an unsupported condition to the claim"
+  ],
+  "practice": {
+    "allowedLevels": [1, 2, 3],
+    "optionsPerQuestion": 4,
+    "releasedQuestionsPerPage": 50,
+    "levelDistribution": {"1": 20, "2": 15, "3": 15},
+    "displayedPerSession": {"1": 5, "2": 5, "3": 5},
+    "requiredFields": ["id", "primaryPage", "level", "format", "neetSyllabusUnit", "sourceAnchorIds", "stem", "options", "correctOptionId", "solution", "reviewStatus"],
+    "maxIdenticalNormalizedStems": 1,
+    "maxMechanicalVariantsPerAnchor": 0,
+    "humanReviewRequired": true
+  },
+  "pyq": {
+    "requiredProvenance": ["book", "sourcePage", "keyPage"],
+    "questionScanRequired": true,
+    "keyScanRequired": true,
+    "printedOrderLedgerRequired": true,
+    "humanKeyReviewRequired": true
+  },
+  "highlights": {
+    "boundsPercent": {"min": 0, "max": 100},
+    "minimumHeightPercent": 0.65,
+    "minimumWidthPercent": 1.5,
+    "visualScreenshotRequired": true,
+    "isolatedUnitForbidden": true,
+    "humanVisualReviewRequired": true
+  },
+  "statuses": ["READY", "QUARANTINED", "NOT_BUILT", "VISUAL_REVIEW_PENDING"],
+  "selfCertificationAllowed": false
+}

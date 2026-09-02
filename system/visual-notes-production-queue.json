@@ -1,0 +1,4558 @@
+{
+  "version": "2.0",
+  "generatedAt": "2026-08-29T04:40:46.39Z",
+  "designSpec": "system/TWO_COLUMN_VISUAL_NOTES_SPEC.md",
+  "chapterCount": 13,
+  "pageCount": 226,
+  "completedCount": 10,
+  "jobs": [
+    {
+      "id": "ch01-p01",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-01/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p02",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-01/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p03",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-01/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p04",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-01/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "completedAt": "2026-08-29T04:40:46.376Z",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p05",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 5,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#5",
+      "layout": "NAXRA_TWO_COLUMN_RUNTIME_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceLedgerPath": "chapters/01-sexual-reproduction-in-flowering-plants/audits/notes/page-05-source-ledger.json",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-05-anther-microsporangia-v1.png",
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-05.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p06",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 6,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#6",
+      "layout": "NAXRA_TWO_COLUMN_RUNTIME_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceLedgerPath": "chapters/01-sexual-reproduction-in-flowering-plants/audits/notes/page-06-source-ledger.json",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-06-microsporogenesis-v1.png",
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-06.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p07",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 7,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#7",
+      "layout": "NAXRA_TWO_COLUMN_RUNTIME_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceLedgerPath": "chapters/01-sexual-reproduction-in-flowering-plants/audits/notes/page-07-source-ledger.json",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-07-pollen-grain-v1.png",
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-07.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p08",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 8,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#8",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-08-viability-pistil-v1.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p09",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 9,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#9",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-09-pistil-ovule-v1.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p10",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 10,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#10",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-10-megasporogenesis-v1.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p11",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 11,
+      "output": "chapters/01-sexual-reproduction-in-flowering-plants/rich-notes.js#11",
+      "visualAsset": "chapters/01-sexual-reproduction-in-flowering-plants/assets/note-diagrams/page-11-embryo-sac-v1.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p12",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-01/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-12.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p13",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-01/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-13.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p14",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-01/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-14.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p15",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-01/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-15.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p16",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-01/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-16.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p17",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 17,
+      "output": "assets/visual-notes/chapter-01/page-17.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-17.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#17",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p18",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 18,
+      "output": "assets/visual-notes/chapter-01/page-18.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-18.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#18",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p19",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 19,
+      "output": "assets/visual-notes/chapter-01/page-19.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-19.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#19",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p20",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 20,
+      "output": "assets/visual-notes/chapter-01/page-20.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-20.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#20",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p21",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 21,
+      "output": "assets/visual-notes/chapter-01/page-21.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-21.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#21",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p22",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 22,
+      "output": "assets/visual-notes/chapter-01/page-22.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-22.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#22",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p23",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 23,
+      "output": "assets/visual-notes/chapter-01/page-23.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-23.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#23",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p24",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 24,
+      "output": "assets/visual-notes/chapter-01/page-24.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-24.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#24",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch01-p25",
+      "chapter": 1,
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "pdf": "sources/ncert/chapter-pdfs/lebo101.pdf",
+      "pdfPage": 25,
+      "output": "assets/visual-notes/chapter-01/page-25.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-01/page-25.png",
+      "sourceDraft": "chapters/01-sexual-reproduction-in-flowering-plants/source-notes.js#25",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p01",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 1,
+      "output": "chapters/02-human-reproduction/rich-notes.js#1",
+      "layout": "NAXRA_TEXT_LED_NOTEBOOK_V2",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "textLedBlueprint": true,
+        "visualComposed": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-01.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceLedgerPath": "chapters/02-human-reproduction/audits/notes/page-01-source-ledger.json",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p02",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 2,
+      "output": "chapters/02-human-reproduction/rich-notes.js#2",
+      "layout": "NAXRA_TEXT_LED_NOTEBOOK_V2",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "textLedBlueprint": true,
+        "visualComposed": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-02.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceLedgerPath": "chapters/02-human-reproduction/audits/notes/page-02-source-ledger.json",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p03",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 3,
+      "output": "chapters/02-human-reproduction/rich-notes.js#3",
+      "layout": "NAXRA_TEXT_LED_NOTEBOOK_V2",
+      "status": "COMPLETE",
+      "gates": {
+        "sourceLedger": true,
+        "textLedBlueprint": true,
+        "visualComposed": true,
+        "sourceAudit": true,
+        "browserVerified": true
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-03.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceLedgerPath": "chapters/02-human-reproduction/audits/notes/page-03-source-ledger.json",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p04",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-02/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-04.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p05",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-02/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-05.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p06",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-02/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-06.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p07",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-02/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-07.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p08",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-02/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-08.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p09",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-02/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-09.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p10",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-02/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-10.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p11",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-02/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-11.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p12",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-02/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-12.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p13",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-02/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-13.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p14",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-02/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-14.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch02-p15",
+      "chapter": 2,
+      "slug": "02-human-reproduction",
+      "pdf": "sources/ncert/chapter-pdfs/lebo102.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-02/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "REAUDIT_REQUIRED",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": true,
+        "imageGenerated": true,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-02/page-15.png",
+      "restoredFrom": "human-reproduction/naxra-study-workspace/assets/student-notes",
+      "sourceDraft": "chapters/02-human-reproduction/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p01",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-03/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-01.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p02",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-03/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-02.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p03",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-03/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-03.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p04",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-03/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-04.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p05",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-03/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-05.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p06",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-03/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-06.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p07",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-03/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-07.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p08",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-03/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-08.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p09",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-03/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-09.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch03-p10",
+      "chapter": 3,
+      "slug": "03-reproductive-health",
+      "pdf": "sources/ncert/chapter-pdfs/lebo103.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-03/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-03/page-10.png",
+      "sourceDraft": "chapters/03-reproductive-health/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p01",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-04/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-01.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p02",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-04/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-02.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p03",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-04/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-03.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p04",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-04/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-04.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p05",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-04/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-05.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p06",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-04/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-06.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p07",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-04/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-07.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p08",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-04/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-08.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p09",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-04/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-09.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p10",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-04/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-10.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p11",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-04/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-11.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p12",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-04/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-12.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p13",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-04/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-13.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p14",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-04/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-14.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p15",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-04/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-15.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p16",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-04/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-16.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p17",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 17,
+      "output": "assets/visual-notes/chapter-04/page-17.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-17.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#17",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p18",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 18,
+      "output": "assets/visual-notes/chapter-04/page-18.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-18.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#18",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p19",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 19,
+      "output": "assets/visual-notes/chapter-04/page-19.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-19.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#19",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p20",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 20,
+      "output": "assets/visual-notes/chapter-04/page-20.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-20.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#20",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p21",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 21,
+      "output": "assets/visual-notes/chapter-04/page-21.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-21.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#21",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p22",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 22,
+      "output": "assets/visual-notes/chapter-04/page-22.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-22.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#22",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p23",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 23,
+      "output": "assets/visual-notes/chapter-04/page-23.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-23.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#23",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p24",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 24,
+      "output": "assets/visual-notes/chapter-04/page-24.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-24.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#24",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p25",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 25,
+      "output": "assets/visual-notes/chapter-04/page-25.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-25.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#25",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch04-p26",
+      "chapter": 4,
+      "slug": "04-principles-of-inheritance-and-variation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo104.pdf",
+      "pdfPage": 26,
+      "output": "assets/visual-notes/chapter-04/page-26.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-04/page-26.png",
+      "sourceDraft": "chapters/04-principles-of-inheritance-and-variation/source-notes.js#26",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p01",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-05/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-01.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p02",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-05/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-02.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p03",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-05/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-03.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p04",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-05/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-04.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p05",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-05/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-05.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p06",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-05/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-06.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p07",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-05/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-07.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p08",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-05/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-08.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p09",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-05/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-09.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p10",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-05/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-10.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p11",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-05/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-11.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p12",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-05/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-12.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p13",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-05/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-13.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p14",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-05/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-14.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p15",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-05/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-15.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p16",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-05/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-16.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p17",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 17,
+      "output": "assets/visual-notes/chapter-05/page-17.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-17.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#17",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p18",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 18,
+      "output": "assets/visual-notes/chapter-05/page-18.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-18.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#18",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p19",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 19,
+      "output": "assets/visual-notes/chapter-05/page-19.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-19.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#19",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p20",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 20,
+      "output": "assets/visual-notes/chapter-05/page-20.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-20.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#20",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p21",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 21,
+      "output": "assets/visual-notes/chapter-05/page-21.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-21.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#21",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p22",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 22,
+      "output": "assets/visual-notes/chapter-05/page-22.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-22.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#22",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p23",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 23,
+      "output": "assets/visual-notes/chapter-05/page-23.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-23.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#23",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p24",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 24,
+      "output": "assets/visual-notes/chapter-05/page-24.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-24.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#24",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p25",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 25,
+      "output": "assets/visual-notes/chapter-05/page-25.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-25.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#25",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p26",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 26,
+      "output": "assets/visual-notes/chapter-05/page-26.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-26.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#26",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p27",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 27,
+      "output": "assets/visual-notes/chapter-05/page-27.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-27.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#27",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p28",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 28,
+      "output": "assets/visual-notes/chapter-05/page-28.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-28.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#28",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p29",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 29,
+      "output": "assets/visual-notes/chapter-05/page-29.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-29.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#29",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p30",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 30,
+      "output": "assets/visual-notes/chapter-05/page-30.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-30.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#30",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch05-p31",
+      "chapter": 5,
+      "slug": "05-molecular-basis-of-inheritance",
+      "pdf": "sources/ncert/chapter-pdfs/lebo105.pdf",
+      "pdfPage": 31,
+      "output": "assets/visual-notes/chapter-05/page-31.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-05/page-31.png",
+      "sourceDraft": "chapters/05-molecular-basis-of-inheritance/source-notes.js#31",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p01",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-06/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-01.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p02",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-06/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-02.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p03",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-06/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-03.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p04",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-06/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-04.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p05",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-06/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-05.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p06",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-06/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-06.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p07",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-06/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-07.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p08",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-06/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-08.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p09",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-06/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-09.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p10",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-06/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-10.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p11",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-06/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-11.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p12",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-06/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-12.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p13",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-06/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-13.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p14",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-06/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-14.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p15",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-06/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-15.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p16",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-06/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-16.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch06-p17",
+      "chapter": 6,
+      "slug": "06-evolution",
+      "pdf": "sources/ncert/chapter-pdfs/lebo106.pdf",
+      "pdfPage": 17,
+      "output": "assets/visual-notes/chapter-06/page-17.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-06/page-17.png",
+      "sourceDraft": "chapters/06-evolution/source-notes.js#17",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p01",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-07/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-01.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p02",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-07/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-02.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p03",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-07/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-03.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p04",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-07/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-04.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p05",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-07/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-05.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p06",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-07/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-06.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p07",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-07/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-07.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p08",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-07/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-08.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p09",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-07/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-09.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p10",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-07/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-10.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p11",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-07/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-11.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p12",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-07/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-12.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p13",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-07/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-13.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p14",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-07/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-14.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p15",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-07/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-15.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p16",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-07/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-16.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p17",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 17,
+      "output": "assets/visual-notes/chapter-07/page-17.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-17.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#17",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p18",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 18,
+      "output": "assets/visual-notes/chapter-07/page-18.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-18.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#18",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p19",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 19,
+      "output": "assets/visual-notes/chapter-07/page-19.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-19.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#19",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p20",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 20,
+      "output": "assets/visual-notes/chapter-07/page-20.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-20.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#20",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p21",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 21,
+      "output": "assets/visual-notes/chapter-07/page-21.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-21.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#21",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch07-p22",
+      "chapter": 7,
+      "slug": "07-human-health-and-disease",
+      "pdf": "sources/ncert/chapter-pdfs/lebo107.pdf",
+      "pdfPage": 22,
+      "output": "assets/visual-notes/chapter-07/page-22.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-07/page-22.png",
+      "sourceDraft": "chapters/07-human-health-and-disease/source-notes.js#22",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p01",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-08/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-01.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p02",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-08/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-02.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p03",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-08/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-03.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p04",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-08/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-04.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p05",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-08/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-05.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p06",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-08/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-06.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p07",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-08/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-07.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p08",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-08/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-08.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p09",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-08/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-09.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p10",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-08/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-10.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p11",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-08/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-11.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch08-p12",
+      "chapter": 8,
+      "slug": "08-microbes-in-human-welfare",
+      "pdf": "sources/ncert/chapter-pdfs/lebo108.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-08/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-08/page-12.png",
+      "sourceDraft": "chapters/08-microbes-in-human-welfare/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p01",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-09/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-01.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p02",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-09/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-02.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p03",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-09/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-03.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p04",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-09/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-04.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p05",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-09/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-05.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p06",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-09/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-06.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p07",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-09/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-07.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p08",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-09/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-08.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p09",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-09/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-09.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p10",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-09/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-10.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p11",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-09/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-11.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p12",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-09/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-12.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p13",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-09/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-13.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p14",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-09/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-14.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p15",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-09/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-15.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch09-p16",
+      "chapter": 9,
+      "slug": "09-biotechnology-principles-and-processes",
+      "pdf": "sources/ncert/chapter-pdfs/lebo109.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-09/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-09/page-16.png",
+      "sourceDraft": "chapters/09-biotechnology-principles-and-processes/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p01",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-10/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-01.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p02",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-10/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-02.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p03",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-10/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-03.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p04",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-10/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-04.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p05",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-10/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-05.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p06",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-10/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-06.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p07",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-10/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-07.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p08",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-10/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-08.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p09",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-10/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-09.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p10",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-10/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-10.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch10-p11",
+      "chapter": 10,
+      "slug": "10-biotechnology-and-its-applications",
+      "pdf": "sources/ncert/chapter-pdfs/lebo110.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-10/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-10/page-11.png",
+      "sourceDraft": "chapters/10-biotechnology-and-its-applications/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p01",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-11/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-01.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p02",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-11/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-02.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p03",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-11/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-03.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p04",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-11/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-04.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p05",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-11/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-05.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p06",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-11/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-06.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p07",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-11/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-07.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p08",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-11/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-08.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p09",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-11/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-09.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p10",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-11/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-10.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p11",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-11/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-11.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p12",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-11/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-12.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p13",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-11/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-13.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#13",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p14",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 14,
+      "output": "assets/visual-notes/chapter-11/page-14.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-14.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#14",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p15",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 15,
+      "output": "assets/visual-notes/chapter-11/page-15.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-15.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#15",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p16",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 16,
+      "output": "assets/visual-notes/chapter-11/page-16.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-16.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#16",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch11-p17",
+      "chapter": 11,
+      "slug": "11-organisms-and-populations",
+      "pdf": "sources/ncert/chapter-pdfs/lebo111.pdf",
+      "pdfPage": 17,
+      "output": "assets/visual-notes/chapter-11/page-17.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-11/page-17.png",
+      "sourceDraft": "chapters/11-organisms-and-populations/source-notes.js#17",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p01",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-12/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-01.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p02",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-12/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-02.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p03",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-12/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-03.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p04",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-12/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-04.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p05",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-12/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-05.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p06",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-12/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-06.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p07",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-12/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-07.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p08",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-12/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-08.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p09",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-12/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-09.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p10",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-12/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-10.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch12-p11",
+      "chapter": 12,
+      "slug": "12-ecosystem",
+      "pdf": "sources/ncert/chapter-pdfs/lebo112.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-12/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-12/page-11.png",
+      "sourceDraft": "chapters/12-ecosystem/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p01",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 1,
+      "output": "assets/visual-notes/chapter-13/page-01.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-01.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#1",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p02",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 2,
+      "output": "assets/visual-notes/chapter-13/page-02.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-02.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#2",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p03",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 3,
+      "output": "assets/visual-notes/chapter-13/page-03.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-03.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#3",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p04",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 4,
+      "output": "assets/visual-notes/chapter-13/page-04.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-04.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#4",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p05",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 5,
+      "output": "assets/visual-notes/chapter-13/page-05.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-05.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#5",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p06",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 6,
+      "output": "assets/visual-notes/chapter-13/page-06.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-06.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#6",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p07",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 7,
+      "output": "assets/visual-notes/chapter-13/page-07.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-07.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#7",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p08",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 8,
+      "output": "assets/visual-notes/chapter-13/page-08.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-08.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#8",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p09",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 9,
+      "output": "assets/visual-notes/chapter-13/page-09.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-09.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#9",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p10",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 10,
+      "output": "assets/visual-notes/chapter-13/page-10.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-10.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#10",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p11",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 11,
+      "output": "assets/visual-notes/chapter-13/page-11.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-11.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#11",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p12",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 12,
+      "output": "assets/visual-notes/chapter-13/page-12.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-12.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#12",
+      "sourceDraftBuilt": true
+    },
+    {
+      "id": "ch13-p13",
+      "chapter": 13,
+      "slug": "13-biodiversity-and-conservation",
+      "pdf": "sources/ncert/chapter-pdfs/lebo113.pdf",
+      "pdfPage": 13,
+      "output": "assets/visual-notes/chapter-13/page-13.png",
+      "layout": "NAXRA_TWO_COLUMN_V1",
+      "status": "SOURCE_LEDGER_PENDING",
+      "gates": {
+        "sourceLedger": false,
+        "twoColumnBlueprint": false,
+        "imageGenerated": false,
+        "sourceAudit": false,
+        "browserVerified": false
+      },
+      "draftOutput": "assets/visual-notes/draft-batch-20260829/chapter-13/page-13.png",
+      "sourceDraft": "chapters/13-biodiversity-and-conservation/source-notes.js#13",
+      "sourceDraftBuilt": true
+    }
+  ],
+  "assetReadyCount": 19,
+  "masterNotes": {
+    "required": 26,
+    "built": 26,
+    "status": "DRAFT_REVIEW_REQUIRED",
+    "perChapter": 2
+  }
+}

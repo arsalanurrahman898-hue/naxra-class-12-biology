@@ -1,0 +1,20 @@
+{
+  "generatedFrom": "audits/fresh-luna-audit/fresh-luna-audit.json",
+  "updatedAt": "2026-08-27",
+  "overall": "QUARANTINED",
+  "chapters": {
+    "01-sexual-reproduction-in-flowering-plants": {"status": "PARTIALLY_RELEASED", "reason": "NCERT page 7 has one complete 50-item reviewed bank (20 Level 1, 15 Level 2, 15 Level 3); all other legacy items remain blocked. Printed PYQ Q49-Q59 are missing because the supplied source omits their question page."},
+    "02-human-reproduction": {"status": "QUARANTINED", "reason": "student-facing meta language and difficulty quality failures"},
+    "03-reproductive-health": {"status": "QUARANTINED", "reason": "student-facing meta language and difficulty quality failures"},
+    "04-principles-of-inheritance-and-variation": {"status": "QUARANTINED", "reason": "student-facing meta language and difficulty quality failures"},
+    "05-molecular-basis-of-inheritance": {"status": "QUARANTINED", "reason": "student-facing meta language and difficulty quality failures"},
+    "06-evolution": {"status": "QUARANTINED", "reason": "student-facing meta language and difficulty quality failures"},
+    "07-human-health-and-disease": {"status": "QUARANTINED", "reason": "1100 legacy practice items failed the independent NEET/schema/review gate; page 4 has a reviewed 15-item pilot"},
+    "08-microbes-in-human-welfare": {"status": "QUARANTINED", "reason": "mechanical wrapper question bank"},
+    "09-biotechnology-principles-and-processes": {"status": "QUARANTINED", "reason": "mechanical wrapper question bank"},
+    "10-biotechnology-and-its-applications": {"status": "QUARANTINED", "reason": "mechanical wrapper question bank"},
+    "11-organisms-and-populations": {"status": "QUARANTINED", "reason": "mechanical wrapper question bank"},
+    "12-ecosystem": {"status": "QUARANTINED", "reason": "mechanical wrapper question bank"},
+    "13-biodiversity-and-conservation": {"status": "QUARANTINED", "reason": "mechanical wrapper question bank"}
+  }
+}

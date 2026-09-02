@@ -1,0 +1,1975 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-08-28T16:03:39.590Z",
+  "rule": "Luna supplies unlabelled assets; NAXRA supplies verified text and labels.",
+  "chapters": [
+    {
+      "slug": "01-sexual-reproduction-in-flowering-plants",
+      "coreAssetKit": [
+        "flower longitudinal section",
+        "anther and microsporangium cross-section",
+        "pollen wall macro view",
+        "ovule and embryo-sac cutaway",
+        "double fertilisation sequence",
+        "seed and embryo development"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 17,
+          "title": "NCERT page 17",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 18,
+          "title": "NCERT page 18",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 19,
+          "title": "NCERT page 19",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 20,
+          "title": "NCERT page 20",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 21,
+          "title": "NCERT page 21",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 22,
+          "title": "NCERT page 22",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 23,
+          "title": "NCERT page 23",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 24,
+          "title": "NCERT page 24",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 25,
+          "title": "NCERT page 25",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "02-human-reproduction",
+      "coreAssetKit": [
+        "male tract cutaway",
+        "female tract cutaway",
+        "gametogenesis lineage",
+        "menstrual cycle timeline",
+        "fertilisation to implantation journey",
+        "placenta interface"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "03-reproductive-health",
+      "coreAssetKit": [
+        "contraception mechanism comparison",
+        "ART process map",
+        "infection transmission routes",
+        "population-health intervention map"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "04-principles-of-inheritance-and-variation",
+      "coreAssetKit": [
+        "Mendel cross board",
+        "chromosome and allele visual",
+        "pedigree scaffold",
+        "recombination map",
+        "mutation comparison"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 17,
+          "title": "NCERT page 17",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 18,
+          "title": "NCERT page 18",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 19,
+          "title": "NCERT page 19",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 20,
+          "title": "NCERT page 20",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 21,
+          "title": "NCERT page 21",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 22,
+          "title": "NCERT page 22",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 23,
+          "title": "NCERT page 23",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 24,
+          "title": "NCERT page 24",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 25,
+          "title": "NCERT page 25",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 26,
+          "title": "NCERT page 26",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "05-molecular-basis-of-inheritance",
+      "coreAssetKit": [
+        "DNA helix cutaway",
+        "replication fork",
+        "transcription complex",
+        "translation sequence",
+        "lac operon",
+        "DNA fingerprint lanes"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 17,
+          "title": "NCERT page 17",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 18,
+          "title": "NCERT page 18",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 19,
+          "title": "NCERT page 19",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 20,
+          "title": "NCERT page 20",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 21,
+          "title": "NCERT page 21",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 22,
+          "title": "NCERT page 22",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 23,
+          "title": "NCERT page 23",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 24,
+          "title": "NCERT page 24",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 25,
+          "title": "NCERT page 25",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 26,
+          "title": "NCERT page 26",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 27,
+          "title": "NCERT page 27",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 28,
+          "title": "NCERT page 28",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 29,
+          "title": "NCERT page 29",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 30,
+          "title": "NCERT page 30",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 31,
+          "title": "NCERT page 31",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "06-evolution",
+      "coreAssetKit": [
+        "early earth chemistry",
+        "natural selection sequence",
+        "homology and analogy comparison",
+        "allele pool",
+        "adaptive radiation tree"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 17,
+          "title": "NCERT page 17",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "07-human-health-and-disease",
+      "coreAssetKit": [
+        "immune response layers",
+        "pathogen transmission routes",
+        "malaria and typhoid map",
+        "HIV target cell",
+        "cancer control diagram",
+        "drug abuse synapse"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 17,
+          "title": "NCERT page 17",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 18,
+          "title": "NCERT page 18",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 19,
+          "title": "NCERT page 19",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 20,
+          "title": "NCERT page 20",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 21,
+          "title": "NCERT page 21",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 22,
+          "title": "NCERT page 22",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "08-microbes-in-human-welfare",
+      "coreAssetKit": [
+        "fermentation vessel",
+        "sewage treatment flow",
+        "biogas plant",
+        "biofertiliser root zone",
+        "microbe product comparison"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "09-biotechnology-principles-and-processes",
+      "coreAssetKit": [
+        "restriction cut",
+        "plasmid vector",
+        "PCR cycle",
+        "cloning workflow",
+        "bioreactor",
+        "downstream processing"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "10-biotechnology-and-its-applications",
+      "coreAssetKit": [
+        "insulin production",
+        "gene therapy workflow",
+        "Bt crop interaction",
+        "RNA interference",
+        "GM crop balance"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "11-organisms-and-populations",
+      "coreAssetKit": [
+        "habitat and niche",
+        "growth curves",
+        "age pyramids",
+        "predator prey interaction",
+        "species interaction grid"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 14,
+          "title": "NCERT page 14",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 15,
+          "title": "NCERT page 15",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 16,
+          "title": "NCERT page 16",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 17,
+          "title": "NCERT page 17",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "12-ecosystem",
+      "coreAssetKit": [
+        "trophic landscape",
+        "energy pyramid",
+        "decomposition",
+        "nutrient cycle",
+        "succession timeline"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "slug": "13-biodiversity-and-conservation",
+      "coreAssetKit": [
+        "species richness",
+        "latitudinal gradient",
+        "extinction drivers",
+        "in situ and ex situ",
+        "hotspot network"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "title": "NCERT page 1",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 2,
+          "title": "NCERT page 2",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 3,
+          "title": "NCERT page 3",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 4,
+          "title": "NCERT page 4",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 5,
+          "title": "NCERT page 5",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 6,
+          "title": "NCERT page 6",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 7,
+          "title": "NCERT page 7",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 8,
+          "title": "NCERT page 8",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 9,
+          "title": "NCERT page 9",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 10,
+          "title": "NCERT page 10",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 11,
+          "title": "NCERT page 11",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 12,
+          "title": "NCERT page 12",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        },
+        {
+          "page": 13,
+          "title": "NCERT page 13",
+          "noteText": "NEEDS_VERIFIED_TRANSCRIPTION",
+          "visual": "SELECT_FROM_CHAPTER_CORE_KIT_OR_REQUEST_NEW_UNLABELLED_ASSET",
+          "labels": "HTML_OVERLAY_REQUIRED",
+          "status": "NOT_STARTED"
+        }
+      ]
+    }
+  ]
+}

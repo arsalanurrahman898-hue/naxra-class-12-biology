@@ -1,0 +1,30 @@
+/* NCERT-reviewed Human Reproduction practice: pages 9-12. */
+(function(){
+const R={9:[
+['menses-duration','Menstrual flow commonly lasts:','3–5 days','10–15 days',['one hour','the entire cycle'],'The menstrual phase lasts approximately three to five days.'],
+['menses-cause','Menstrual flow contains material from breakdown of the:','endometrium and its blood vessels','myometrium only',['ovary wall only','fallopian tube'],'The endometrial lining and associated vessels break down.'],
+['condition','Menstruation normally occurs when the released ovum is:','not fertilised','fertilised and implanted',['still in a primary follicle','inside the testis'],'Absence of fertilisation permits the cycle to proceed to menstruation.'],
+['follicular','During the follicular phase, follicles grow while the endometrium:','regenerates by proliferation','degenerates continuously',['becomes placenta','forms semen'],'Follicular growth and endometrial regeneration occur together.'],
+['absence','Absence of menstruation:','may indicate pregnancy but can have other causes','always proves pregnancy',['always proves infertility','is menopause at every age'],'Stress or poor health can also delay or suppress menstruation.']],
+10:[
+['surge','The mid-cycle LH surge induces:','rupture of the Graafian follicle and ovulation','menstrual bleeding',['implantation','spermatogenesis'],'The LH peak triggers ovulation around mid-cycle.'],
+['luteum','After ovulation, the remaining Graafian follicle forms the:','corpus luteum','primary follicle',['morula','placenta'],'The ruptured follicle transforms into corpus luteum.'],
+['progesterone','The corpus luteum secretes large amounts of:','progesterone','FSH only',['hCG before pregnancy','testosterone only'],'Progesterone maintains an implantation-ready endometrium.'],
+['no-fertilisation','Without fertilisation, corpus-luteum degeneration leads to:','endometrial disintegration and menstruation','permanent pregnancy',['placenta formation','continued LH surge'],'Loss of luteal support begins a new menstrual cycle.'],
+['site','Human fertilisation normally occurs in the:','ampullary region of the fallopian tube','uterine cervix',['vagina','ovary cortex'],'Sperm and secondary oocyte must arrive simultaneously in the ampullary region.']],
+11:[
+['meiosis2','Sperm contact and entry induce completion of:','meiosis II of the secondary oocyte','mitosis of spermatogonia',['meiosis I of sperm','cleavage of morula'],'Completion of meiosis II forms a second polar body and haploid ovum.'],
+['zygote','Fusion of haploid sperm and ovum nuclei forms a:','diploid zygote','haploid blastocyst',['triploid placenta','diploid sperm'],'Nuclear fusion restores the diploid chromosome number.'],
+['sex','The chromosomal sex of the baby is determined by the:','X- or Y-bearing sperm','X-bearing ovum',['uterine wall','maternal diet'],'All ova carry X; sperm contributes either X or Y.'],
+['cleavage','Cleavage is:','mitotic division of the moving zygote','meiotic division of placenta',['rupture of follicle','fusion of pronuclei only'],'The zygote divides mitotically while travelling through the oviduct.'],
+['blastomeres','The 2-, 4-, 8- and 16-cell cleavage products are called:','blastomeres','trophoblasts only',['chorionic villi','polar bodies'],'Cleavage daughter cells are blastomeres.']],
+12:[
+['morula','An embryo with approximately 8–16 blastomeres is a:','morula','gastrula',['zygote','placenta'],'The compact 8–16 cell stage is the morula.'],
+['blastocyst','A blastocyst contains outer trophoblast and:','inner cell mass','corpus luteum',['zona-free sperm','myometrium'],'The inner cell mass gives rise to the embryo.'],
+['implantation','Implantation means the blastocyst becomes embedded in the:','endometrium','myometrium only',['ovary cortex','cervical lumen'],'Trophoblast attaches and uterine cells cover the blastocyst.'],
+['placenta','The placenta is jointly formed by:','chorionic villi and uterine tissue','embryo alone',['myometrium alone','ovarian follicles'],'Fetal chorionic villi interdigitate with maternal uterine tissue.'],
+['cord','The placenta connects to the embryo through the:','umbilical cord','fallopian tube',['cervix','corpus luteum'],'The umbilical cord transports substances between embryo and placenta.']]};
+const O=(id,text)=>({id,text}),put=(c,w,p)=>{let a=[...w];return ['A','B','C','D'].map(id=>O(id,id===p?c:a.shift()));},out=[],P1=['A','B','C','D','A'],P2=['B','C','D','A','B'],P3=['A','B','C','D','A'];
+for(const p of [9,10,11,12]){const f=R[p];f.forEach((x,i)=>{const a=`hr-p${p}-${x[0]}`,w=[x[3],...x[4]],n=f[(i+1)%5];out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L1-Q0${i+1}`,primaryPage:p,level:1,sourceAnchorIds:[a],stem:x[1],options:put(x[2],w,P1[i]),correctOptionId:P1[i],solution:x[5]});out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L2-Q0${i+1}`,primaryPage:p,level:2,sourceAnchorIds:[a],stem:`A learner selects “${x[3]}”. Which correction matches NCERT?`,options:put(x[2],w,P2[i]),correctOptionId:P2[i],solution:x[5]});out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L3-Q0${i+1}`,primaryPage:p,level:3,sourceAnchorIds:[a,`hr-p${p}-${n[0]}`],stem:`Which linked pair about “${x[1]}” is fully correct?`,options:put(`${x[5]} ${n[5]}`,[`${x[3]}; ${n[3]}`,`${x[3]}; ${n[2]}`,`${x[2]}; ${n[3]}`],P3[i]),correctOptionId:P3[i],solution:`Both statements follow NCERT page ${p}.`});});for(const l of [1,2,3]){const b=out.filter(q=>q.primaryPage===p&&q.level===l),target=l===1?20:15;for(let i=0;i<target-b.length;i++){const q=b[i%5],ans=q.options.find(o=>o.id===q.correctOptionId).text,pos=(l===2?['C','D','A','B']:['B','C','D','A'])[i%4];out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L${l}-R${String(i+1).padStart(2,'0')}`,primaryPage:p,level:l,derivedFrom:q.id,sourceAnchorIds:q.sourceAnchorIds,stem:`Which page-${p} question is answered most directly by “${ans}”?`,options:put(q.stem,b.filter(y=>y!==q).slice(0,3).map(y=>y.stem),pos),correctOptionId:pos,solution:q.solution});}}}
+window.NAXRA_HUMAN_QUESTIONS.push(...out);
+})();

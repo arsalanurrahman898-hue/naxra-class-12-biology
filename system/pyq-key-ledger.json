@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "basis": "Fresh visual reading of the photographed printed answer-key page for each chapter; expectedCount is the highest contiguous printed question number shown by that key.",
+  "chapters": {
+    "01-sexual-reproduction-in-flowering-plants": {"expectedCount": 59, "keyScan": "page-094.png", "note": "Printed explanations continue through Q59; the supplied PDF skips printed question page 354, so Q49-Q59 cannot be reconstructed from the local source alone."},
+    "02-human-reproduction": {"expectedCount": 39, "keyScan": "page-098.png"},
+    "03-reproductive-health": {"expectedCount": 40, "keyScan": "page-103.png"},
+    "04-principles-of-inheritance-and-variation": {"expectedCount": 69, "keyScan": "page-110.png"},
+    "05-molecular-basis-of-inheritance": {"expectedCount": 86, "keyScan": "page-120.png"},
+    "06-evolution": {"expectedCount": 45, "keyScan": "page-127.png"},
+    "07-human-health-and-disease": {"expectedCount": 42, "keyScan": "page-132.png"},
+    "08-microbes-in-human-welfare": {"expectedCount": 19, "keyScan": "page-136.png"},
+    "09-biotechnology-principles-and-processes": {"expectedCount": 61, "keyScan": "page-141.png"},
+    "10-biotechnology-and-its-applications": {"expectedCount": 36, "keyScan": "page-147.png"},
+    "11-organisms-and-populations": {"expectedCount": 42, "keyScan": "page-152.png"},
+    "12-ecosystem": {"expectedCount": 25, "keyScan": "page-156.png"},
+    "13-biodiversity-and-conservation": {"expectedCount": 36, "keyScan": "page-160.png"}
+  }
+}

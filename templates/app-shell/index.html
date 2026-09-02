@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NAXRA Chapter Shell</title>
+  <link rel="stylesheet" href="../../system/design-tokens.css">
+  <link rel="stylesheet" href="./shell.css">
+</head>
+<body data-nx-shell>
+  <header class="app-header">
+    <a class="brand" href="#">NAXRA <span>Biology</span></a>
+    <div class="chapter-title"><small>CLASS 12 · CHAPTER XX</small><strong>Chapter title</strong></div>
+    <div class="header-progress"><span>Page <b id="headerPage">1</b> of <b id="headerTotal">N</b></span><i><b style="width:8%"></b></i></div>
+  </header>
+
+  <main class="study-shell" data-rail="expanded">
+    <aside class="chapter-rail" data-nx-surface>
+      <button class="rail-toggle" id="railToggle" data-nx-focus aria-label="Collapse chapter navigation" aria-expanded="true">☰</button>
+      <div class="rail-heading"><small>CHAPTER MAP</small><h1>Topics & pages</h1><p>Choose an NCERT page.</p></div>
+      <nav id="pageNav" aria-label="Chapter pages">
+        <button class="page-link active" data-page="1" data-nx-focus><span>1</span><b>Page topic</b><small>NCERT + Note</small></button>
+        <button class="page-link" data-page="2" data-nx-focus><span>2</span><b>Next topic</b><small>NCERT + Note</small></button>
+      </nav>
+    </aside>
+
+    <section class="study-reader" data-nx-surface>
+      <div class="reader-toolbar">
+        <div class="study-mode" role="tablist" aria-label="Study source">
+          <button class="mode-button active" data-mode="ncert" role="tab" aria-selected="true" data-nx-focus>NCERT</button>
+          <button class="mode-button" data-mode="notes" role="tab" aria-selected="false" data-nx-focus>Handwritten Notes</button>
+        </div>
+        <div class="page-stepper"><button data-step="-1" data-nx-focus aria-label="Previous page">←</button><span>Page <b id="readerPage">1</b> of <b>N</b></span><button data-step="1" data-nx-focus aria-label="Next page">→</button></div>
+      </div>
+
+      <div class="reader-stage">
+        <article class="reader-view active" data-view="ncert">
+          <div class="page-placeholder ncert-placeholder"><span>NCERT PAGE 1</span><p>The rendered NCERT page appears here.</p><mark hidden>Exact source highlight</mark></div>
+        </article>
+        <article class="reader-view" data-view="notes" hidden>
+          <div class="note-page" data-nx-paper>
+            <header><small>HANDWRITTEN NOTE · NCERT PAGE 1</small><h2>Page focus</h2></header>
+            <section><h3>NCERT line-by-line</h3><p>Every learning anchor from this NCERT page is explained here in clear, selectable text.</p></section>
+            <section class="why-block"><h3>Why it happens</h3><p>The mechanism connects the facts without leaving the NCERT page context.</p></section>
+            <section><h3>Hand-drawn visual</h3><div class="diagram-placeholder">Verified diagram asset</div></section>
+            <section class="trap-block"><h3>NCERT wording / trap</h3><p>The exact confusion to avoid appears here.</p></section>
+          </div>
+        </article>
+      </div>
+
+      <div class="page-chips" aria-label="Page picker"><button class="active" data-page="1">01</button><button data-page="2">02</button></div>
+    </section>
+
+    <aside class="learning-panel" data-nx-surface>
+      <div class="learning-tabs" role="tablist">
+        <button class="learning-tab active" data-tab="practice" role="tab" aria-selected="true" data-nx-focus>Practice</button>
+        <button class="learning-tab" data-tab="pyq" role="tab" aria-selected="false" data-nx-focus>PYQ</button>
+        <button class="learning-tab" data-tab="insights" role="tab" aria-selected="false" data-nx-focus>Insights</button>
+      </div>
+      <div class="learning-content">
+        <section class="learning-view active" data-panel="practice" role="tabpanel">
+          <div class="panel-heading"><small>NAXRA PRACTICE · PAGE 1</small><h2>5 Level 1 · 5 Level 2 · 5 Level 3</h2></div>
+          <div class="level-switch"><button class="active">Level 1<small>NEET baseline</small></button><button>Level 2<small>Application</small></button><button>Level 3<small>High challenge</small></button></div>
+          <article class="question-card">
+            <div class="question-meta"><span>NAXRA PRACTICE</span><span>LEVEL 1</span><span>DIRECT FACT</span></div>
+            <h3>Question stem uses the current page's verified NCERT anchor.</h3>
+            <div class="options"><button><i>A</i>First plausible option</button><button><i>B</i>Second plausible option</button><button><i>C</i>Third plausible option</button><button><i>D</i>Fourth plausible option</button></div>
+            <button class="source-button">Show NCERT source</button>
+          </article>
+        </section>
+        <section class="learning-view" data-panel="pyq" role="tabpanel" hidden><div class="empty-card"><small>AUTHENTIC PYQ · PAGE 1</small><h2>Only audited historical questions appear here</h2><p>No artificial minimum and no generated question labelled PYQ.</p></div></section>
+        <section class="learning-view" data-panel="insights" role="tabpanel" hidden><div class="insight-grid"><article><small>MARKS</small><b>Not attempted</b><p>+4 / -1 / 0</p></article><article><small>EVIDENCE</small><b>Not enough evidence yet</b><p>Answer five questions to begin.</p></article><article><small>NEXT ACTION</small><b>Start Level 1</b><p>Build a page baseline first.</p></article></div></section>
+      </div>
+    </aside>
+  </main>
+  <script src="./shell.js"></script>
+</body>
+</html>

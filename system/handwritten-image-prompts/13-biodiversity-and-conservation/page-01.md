@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 13-biodiversity-and-conservation · page 1
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 13-biodiversity-and-conservation · source page 1 · title: Biodiversity and Conservation · NCERT page 1
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+If an alien from a distant galaxy were to visit our planet Earth, the first thing that would amaze and baffle him would most probably be the enormous diversity of life that he would encounter. Even for humans, the rich variety of living organisms with which they share this planet never ceases to astonish and fascinate us. The common man would find it hard to believe that there are more than 20,000 species of ants, 3,00,000 species of beetles, 28,000 species of fishes and nearly 20,000 species of orchids. Ecologists and evolutionary biologists have been trying to understand the significance of such diversity by asking important questions– Why are there so many species? Did such great diversity exist throughout earth’s history? How did this diversification come about? How and why is this diversity important to the biosphere? Would it function any differently if the diversity was much less? How do humans benefit from the diversity of life? 13.1 BIODIVERSITY In our biosphere immense diversity (or heterogeneity) exists not only at the species level but at all levels of biological organisation ranging from macromolecules within cells to biomes. Biodiversity is the term popularised by the sociobiologist Edward Wilson to describe the CHAPTER 13 BIODIVERSITY AND CONSERVATION 13.1 Biodiversity 13.2 Biodiversity Conservation
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

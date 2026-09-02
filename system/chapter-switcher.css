@@ -1,0 +1,5 @@
+.chapter-switcher{display:grid;gap:3px;min-width:230px;margin-left:auto;color:var(--nx-muted)}
+.chapter-switcher span{font-size:8px;letter-spacing:.1em;font-weight:850;color:var(--nx-mint-ink)}
+.chapter-switcher select{width:100%;border:1px solid #b8cdca;border-radius:8px;background:#f9fbfa;color:var(--nx-ink);padding:7px 27px 7px 9px;font:700 11px/1.1 Inter,DM Sans,Arial,sans-serif;cursor:pointer}
+.chapter-switcher select:focus{outline:3px solid rgba(85,166,141,.24);outline-offset:2px}
+@media(max-width:820px){.chapter-switcher{min-width:0;width:150px;margin-left:auto}.chapter-switcher select{font-size:9px}.chapter-switcher span{font-size:7px}.app-header{gap:10px}.chapter-title{display:none}}

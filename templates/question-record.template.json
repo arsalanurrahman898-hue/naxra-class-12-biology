@@ -1,0 +1,26 @@
+{
+  "id": "C12B-XX-P01-L2-Q01",
+  "kind": "practice",
+  "primaryPage": 1,
+  "supportingPages": [],
+  "level": 2,
+  "format": "cause-effect",
+  "conceptIds": ["concept-a", "concept-b"],
+  "sourceAnchorIds": ["C12B-XX-P01-S01", "C12B-XX-P01-S02"],
+  "difficultyEvidence": {"anchorCount":2,"reasoningSteps":2,"skill":"application"},
+  "stem": "Question stem",
+  "options": [
+    {"id":"A","text":"Option A","misconceptionTag":"misconception-a"},
+    {"id":"B","text":"Option B","misconceptionTag":"misconception-b"},
+    {"id":"C","text":"Option C","misconceptionTag":"misconception-c"},
+    {"id":"D","text":"Option D","misconceptionTag":"misconception-d"}
+  ],
+  "correctOptionId": "A",
+  "solution": {
+    "reasoningSteps": ["Step 1", "Step 2"],
+    "whyCorrect": "Why A is correct",
+    "whyOthersWrong": {"B":"Why B is wrong","C":"Why C is wrong","D":"Why D is wrong"},
+    "nextNoteBlockId": "NB-001-02"
+  }
+}
+

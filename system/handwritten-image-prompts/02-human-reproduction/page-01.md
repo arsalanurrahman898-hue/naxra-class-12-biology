@@ -1,0 +1,15 @@
+# Real handwritten note prompt · 02-human-reproduction · page 1
+
+Use case: scientific-educational
+Asset type: portrait handwritten study-note sheet for the NAXRA Class 12 Biology app
+Primary request: Generate a real raster image of a handwritten, hand-drawn two-column note sheet for the exact NCERT source page below. Do not generate an HTML/CSS imitation, SVG, poster, or generic summary.
+Source identity: NCERT Biology Reprint 2026-27 · chapter 02-human-reproduction · source page 1 · title: Chapter map and reproductive events
+
+Design system: warm ivory ruled paper; dark navy handwritten ink; selective pastel yellow, mint, coral and lavender highlights; exactly two columns with a clear gutter; text-led page with diagrams only when the source needs a functional visual; natural human handwriting; readable at phone zoom; no rainbow overload.
+
+Fidelity contract: preserve every meaningful source statement, number, named example, condition, figure caption and activity prompt. Keep source order. Mark questions as unanswered prompts unless the source supplies an answer. Any added explanation must be labelled CONCEPT LINK and must not contradict or replace the source. Do not import material from later pages.
+
+Exact source text (use as the sole factual source):
+As you are aware, humans are sexually reproducing and viviparous. The reproductive events in humans include formation of gametes (gametogenesis), i.e., sperms in males and ovum in females, transfer of sperms into the female genital tract (insemination) and fusion of male and female gametes (fertilisation) leading to formation of zygote. This is followed by formation and development of blastocyst and its attachment to the uterine wall (implantation), embryonic development (gestation) and delivery of the baby (parturition). You have learnt that these reproductive events occur after puberty. There are remarkable differences between the reproductive events in the male and in the female, for example, sperm formation continues even in old men, but formation of ovum ceases in women around the age of fifty years. Let us examine the male and female reproductive systems in human. 2.1 THE MALE REPRODUCTIVE SYSTEM The male reproductive system is located in the pelvis region (Figure 2.1a). It includes a pair of testes alongwith accessory ducts, glands and the external genitalia. CHAPTER 2 HUMAN REPRODUCTION 2.1 The Male Reproductive System 2.2 The Female Reproductive System 2.3 Gametogenesis 2.4 Menstrual Cycle 2.5 Fertilisation and Implantation 2.6 Pregnancy and Embryonic Development 2.7 Parturition and Lactation
+
+Required output constraints: no unsupported claims, no random diagrams, no decorative anatomy, no 3D render, no logos, no watermark, no crossed leader lines, no unreadable microtext. If this page contains a figure, recreate only the functionally relevant parts and label them with exact source terminology. If a sentence continues to the next page, visibly mark “continues on next NCERT page” rather than inventing the continuation.

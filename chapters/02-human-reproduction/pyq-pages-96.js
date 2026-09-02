@@ -1,0 +1,19 @@
+/* Exact transcription of visible local-book Human Reproduction PYQs 9-19. */
+(function(){const O=(id,text)=>({id,text}),P=(n,page,year,stem,options,answer)=>({id:`PW-HUMAN-${String(n).padStart(2,'0')}`,kind:'pyq',printedNumber:n,primaryPage:page,year,stem,options:options.map((text,i)=>O(['A','B','C','D'][i],text)),correctOptionId:answer,provenance:{book:'PW 12 Years NEET-UG Biology 2013–2024',sourcePage:96,keyPage:98,explanationPage:99}});window.NAXRA_HUMAN_PYQS.push(
+P(9,8,'2023-Manipur','Given below are two statements regarding oogenesis. Statement I: The primary follicles get surrounded by more layers of granulosa cells, a theca and show a fluid-filled cavity, antrum; now it is called secondary follicle. Statement II: Graafian follicle ruptures to release the secondary oocyte from the ovary by ovulation. Choose the correct answer.',[
+'Statement I is correct but Statement II is incorrect','Statement I is incorrect but Statement II is correct','Both Statement I and Statement II are correct','Both Statement I and Statement II are incorrect'],'B'),
+P(10,6,'2022 Re','How many secondary spermatocytes are required to form 400 million spermatozoa?',['400 million','50 million','100 million','200 million'],'D'),
+P(11,7,'2022','Which statements are true for spermatogenesis but do not hold true for oogenesis? A. It results in haploid gametes. B. Differentiation of gamete occurs after meiosis. C. Meiosis occurs continuously in a mitotically dividing stem-cell population. D. It is controlled by LH and FSH from anterior pituitary. E. It is initiated at puberty.',[
+'B, C and E only','C and E only','B and C only','B, D and E only'],'A'),
+P(12,7,'2022','At which stage of life is oogenesis initiated?',['Adult','Puberty','Embryonic development stage','Birth'],'C'),
+P(13,6,'2022','Given below are two statements. Statement I: Release of sperms into seminiferous tubules is called spermiation. Statement II: Spermiogenesis is the process of formation of sperms from spermatogonia. Choose the correct answer.',[
+'Statement I is incorrect but Statement II is correct','Both Statement I and Statement II are correct','Both Statement I and Statement II are incorrect','Statement I is correct but Statement II is incorrect'],'C'),
+P(14,11,'2021','Meiotic division of the secondary oocyte is completed:',['At the time of copulation','After zygote formation','At the time of fusion of a sperm with an ovum','Prior to ovulation'],'C'),
+P(15,7,'2020-Covid','Select the correct group consisting of haploid cells.',[
+'Secondary spermatocyte, first polar body, ovum','Spermatogonia, primary spermatocyte, spermatid','Primary spermatocyte, secondary spermatocyte, second polar body','Primary oocyte, secondary oocyte, spermatid'],'A'),
+P(16,11,'2019','Extrusion of second polar body from egg nucleus occurs:',['After entry of sperm but before fertilisation','After fertilisation','Before entry of sperm into ovum','Simultaneously with first cleavage'],'A'),
+P(17,6,'2018','The difference between spermiogenesis and spermiation is:',[
+'In spermiogenesis spermatids are formed, while in spermiation spermatozoa are formed','In spermiogenesis spermatozoa are formed, while in spermiation spermatids are formed','In spermiogenesis spermatozoa from Sertoli cells are released into seminiferous-tubule cavity, while in spermiation spermatozoa are formed','In spermiogenesis spermatozoa are formed, while in spermiation spermatozoa are released from Sertoli cells into seminiferous-tubule cavity'],'D'),
+P(18,6,'2015','Which of the following cells during gametogenesis is normally diploid?',['Spermatogonia','Secondary polar body','Primary polar body','Spermatid'],'A'),
+P(19,6,'2013','What is the correct sequence of sperm formation?',['Spermatogonia, spermatocyte, spermatid, spermatozoa','Spermatid, spermatocyte, spermatogonia, spermatozoa','Spermatogonia, spermatozoa, spermatid, spermatocyte','Spermatogonia, spermatozoa, spermatocyte, spermatid'],'A')
+);})();

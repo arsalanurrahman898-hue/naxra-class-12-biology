@@ -1,0 +1,27 @@
+{
+  "page": 1,
+  "ncertAsset": "assets/ncert-pages/page-001.png",
+  "note": {
+    "id": "NOTE-C12B-XX-P001",
+    "title": "Page focus",
+    "blocks": [
+      {"id":"NB-001-01","type":"page-focus","text":"...","anchorIds":["C12B-XX-P01-S01"]},
+      {"id":"NB-001-02","type":"line-complete","text":"...","anchorIds":["C12B-XX-P01-S02"]},
+      {"id":"NB-001-03","type":"why-mechanism","text":"...","anchorIds":["C12B-XX-P01-S03"]},
+      {"id":"NB-001-04","type":"ncert-trap","text":"...","anchorIds":["C12B-XX-P01-S04"]},
+      {"id":"NB-001-05","type":"recall","items":["...","...","..."],"anchorIds":[]}
+    ],
+    "diagramAssets": ["assets/note-diagrams/page-001-diagram-01.png"]
+  },
+  "anchors": [
+    {
+      "id": "C12B-XX-P01-S01",
+      "type": "sentence",
+      "sourceSummary": "short audit paraphrase",
+      "bbox": {"x":0.1,"y":0.12,"width":0.8,"height":0.08},
+      "noteBlockIds": ["NB-001-01"],
+      "status": "covered"
+    }
+  ]
+}
+

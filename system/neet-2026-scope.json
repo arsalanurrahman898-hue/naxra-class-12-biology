@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "officialSource": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf",
+  "authority": "National Medical Commission syllabus published through the official NTA NEET website",
+  "exam": "NEET (UG) 2026",
+  "globalExclusions": [
+    "unit introductions and chapter-order lists",
+    "scientist biographies unless the scientist or discovery is explicitly named in the syllabus",
+    "publisher and reprint text",
+    "questions about where wording appears in NCERT",
+    "questions whose only skill is copying or recognising a source sentence"
+  ],
+  "chapters": {
+    "01-sexual-reproduction-in-flowering-plants": "Flower structure; male and female gametophytes; pollination; outbreeding devices; pollen-pistil interaction; double fertilisation; endosperm, embryo, seed and fruit; apomixis, parthenocarpy and polyembryony; significance of seed and fruit formation.",
+    "02-human-reproduction": "Male and female reproductive systems; microscopic anatomy of testis and ovary; gametogenesis; menstrual cycle; fertilisation through blastocyst; implantation; elementary pregnancy, placenta, parturition and lactation.",
+    "03-reproductive-health": "Need for reproductive health; STD prevention; birth control and contraception; MTP; amniocentesis; infertility; IVF, ZIFT and GIFT at elementary awareness level.",
+    "04-principles-of-inheritance-and-variation": "Mendelian inheritance; incomplete dominance; codominance; multiple alleles and blood groups; pleiotropy; elementary polygenic inheritance; chromosome theory; sex determination; linkage and crossing over; sex-linked inheritance; thalassemia; Down, Turner and Klinefelter syndromes.",
+    "05-molecular-basis-of-inheritance": "Genetic material; DNA and RNA; DNA packaging and replication; central dogma; transcription; genetic code; translation; lac operon; genome and HGP; DNA fingerprinting; protein biosynthesis.",
+    "06-evolution": "Origin of life; evidence; Darwin; modern synthetic theory; mutation, recombination and natural selection; gene flow; genetic drift; Hardy-Weinberg principle; adaptive radiation; human evolution.",
+    "07-human-health-and-disease": "Health and disease; listed human pathogens and parasites; basic immunology and vaccines; cancer; HIV and AIDS; adolescence; drug, alcohol and tobacco abuse.",
+    "08-microbes-in-human-welfare": "Microbes in household food processing, industrial production, sewage treatment, energy generation, biocontrol and biofertilisers.",
+    "09-biotechnology-principles-and-processes": "Genetic engineering and recombinant DNA technology.",
+    "10-biotechnology-and-its-applications": "Human insulin and vaccines; gene therapy; Bt crops; transgenic animals; biosafety, biopiracy and patents.",
+    "11-organisms-and-populations": "Population interactions; population growth, birth rate, death rate and age distribution.",
+    "12-ecosystem": "Ecosystem patterns and components; productivity; decomposition; energy flow; pyramids of number, biomass and energy.",
+    "13-biodiversity-and-conservation": "Biodiversity concept, patterns, importance and loss; conservation; hotspots; endangered organisms; extinction; Red Data Book; biosphere reserves; national parks, sanctuaries and sacred groves."
+  }
+}

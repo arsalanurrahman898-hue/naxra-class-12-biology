@@ -1,0 +1,40 @@
+:root {
+  --nx-bg: #e7eef0;
+  --nx-surface: #eef3f2;
+  --nx-surface-strong: #f3f7f5;
+  --nx-paper: #fbf6e9;
+  --nx-paper-line: #dce5e6;
+  --nx-ink: #233f52;
+  --nx-muted: #566d7a;
+  --nx-line: #cbd9dd;
+  --nx-mint: #dff1e9;
+  --nx-mint-strong: #176d5c;
+  --nx-blue: #e2edf6;
+  --nx-blue-strong: #2b6086;
+  --nx-amber: #f7e8c8;
+  --nx-amber-strong: #8a6421;
+  --nx-rose: #f8e6e9;
+  --nx-rose-strong: #8b4552;
+  --nx-shadow-sm: 0 4px 14px rgba(45, 73, 85, .08);
+  --nx-shadow-md: 0 12px 34px rgba(45, 73, 85, .10);
+  --nx-radius-sm: 9px;
+  --nx-radius-md: 14px;
+  --nx-radius-lg: 18px;
+  --nx-space-1: 4px;
+  --nx-space-2: 8px;
+  --nx-space-3: 12px;
+  --nx-space-4: 16px;
+  --nx-space-5: 24px;
+  --nx-space-6: 32px;
+  --nx-rail-expanded: 264px;
+  --nx-rail-collapsed: 72px;
+  --nx-reader-min: 440px;
+  --nx-learning-min: 400px;
+  --nx-transition: 180ms cubic-bezier(.2,.8,.2,1);
+}
+
+[data-nx-shell] { color: var(--nx-ink); background: var(--nx-bg); }
+[data-nx-surface] { background: var(--nx-surface); border-color: var(--nx-line); }
+[data-nx-paper] { background-color: var(--nx-paper); background-image: linear-gradient(var(--nx-paper-line) 1px, transparent 1px); background-size: 100% 30px; }
+[data-nx-focus]:focus-visible { outline: 3px solid rgba(43, 96, 134, .38); outline-offset: 2px; }
+

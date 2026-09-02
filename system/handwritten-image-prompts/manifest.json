@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-08-30T08:26:34.170Z",
+  "purpose": "queued prompts for real raster handwritten-note generation; prompts are not image completion",
+  "chapters": [
+    {
+      "chapter": "01-sexual-reproduction-in-flowering-plants",
+      "pages": 25
+    },
+    {
+      "chapter": "02-human-reproduction",
+      "pages": 15
+    },
+    {
+      "chapter": "03-reproductive-health",
+      "pages": 10
+    },
+    {
+      "chapter": "04-principles-of-inheritance-and-variation",
+      "pages": 26
+    },
+    {
+      "chapter": "05-molecular-basis-of-inheritance",
+      "pages": 31
+    },
+    {
+      "chapter": "06-evolution",
+      "pages": 17
+    },
+    {
+      "chapter": "07-human-health-and-disease",
+      "pages": 22
+    },
+    {
+      "chapter": "08-microbes-in-human-welfare",
+      "pages": 12
+    },
+    {
+      "chapter": "09-biotechnology-principles-and-processes",
+      "pages": 16
+    },
+    {
+      "chapter": "10-biotechnology-and-its-applications",
+      "pages": 11
+    },
+    {
+      "chapter": "11-organisms-and-populations",
+      "pages": 17
+    },
+    {
+      "chapter": "12-ecosystem",
+      "pages": 11
+    },
+    {
+      "chapter": "13-biodiversity-and-conservation",
+      "pages": 13
+    }
+  ]
+}

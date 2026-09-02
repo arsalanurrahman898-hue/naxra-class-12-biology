@@ -1,0 +1,21 @@
+{
+  "chapterId": "C12B-XX",
+  "slug": "xx-chapter-slug",
+  "title": "Exact NCERT chapter title",
+  "owner": "codex-or-antigravity",
+  "ncert": {
+    "file": "../../sources/ncert/chapter-pdfs/lebo1XX.pdf",
+    "expectedPages": 0,
+    "verifiedPages": 0
+  },
+  "pyq": {
+    "file": "../../sources/pyq/pw-12-year-biology-pyq.pdf",
+    "sourceSha256": "67737BDD399225BE5ADC99C59D29A90C4BAA159573BA7A59FF03EE210DF6BA4F",
+    "chapterSourceStartPage": null,
+    "chapterSourceEndPage": null,
+    "answerKeyPages": []
+  },
+  "systemVersion": "1.0.0",
+  "status": "not-started"
+}
+

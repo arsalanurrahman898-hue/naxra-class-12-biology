@@ -1,0 +1,30 @@
+/* NCERT-reviewed Human Reproduction practice: pages 5-8. */
+(function(){
+const R={5:[
+['ampulla','The wider part of the oviduct is the:','ampulla','isthmus',['cervix','vagina'],'Infundibulum leads into the wider ampulla.'],
+['birth-canal','The birth canal is formed by the:','cervical canal and vagina','uterine cavity and ovary',['ampulla and isthmus','fimbriae and cervix'],'The cervical canal together with vagina forms the birth canal.'],
+['uterus-layers','From outside inward, uterine wall layers are:','perimetrium → myometrium → endometrium','endometrium → perimetrium → myometrium',['myometrium → cervix → perimetrium','serosa → ovary → vagina'],'Perimetrium is external, myometrium muscular, and endometrium glandular.'],
+['myometrium','Strong contractions during childbirth are produced by the:','myometrium','endometrium',['perimetrium','hymen'],'The thick smooth-muscle myometrium contracts during delivery.'],
+['hymen','Presence or absence of the hymen is:','not a reliable indicator of virginity or sexual experience','a definitive test of virginity',['proof of ovulation','proof of pregnancy'],'NCERT explicitly rejects hymen status as a reliable indicator.']],
+6:[
+['lobes','Each breast generally contains:','15–20 mammary lobes','1–3 lobes',['about 250 lobules','46 alveoli'],'Glandular tissue is divided into 15–20 mammary lobes.'],
+['alveoli','Milk is secreted and stored initially in the:','alveoli','lactiferous ducts only',['nipple epidermis','mammary fat'],'Alveolar cells secrete milk into alveolar lumens.'],
+['milk-path','The correct milk pathway is:','alveoli → mammary tubules → mammary ducts → ampulla → lactiferous duct','nipple → alveoli → uterus',['lobes → ovary → nipple','ampulla → alveoli → tubules'],'Milk moves from alveoli through progressively larger ducts to the nipple.'],
+['spermatogonia','Each human spermatogonium is:','diploid with 46 chromosomes','haploid with 23 chromosomes',['triploid','without chromosomes'],'Spermatogonia on the seminiferous-tubule wall are diploid.'],
+['meiosis','One primary spermatocyte ultimately forms:','four haploid spermatids','two diploid sperms',['one ovum','eight diploid cells'],'Meiosis I forms two secondary spermatocytes; meiosis II forms four spermatids.']],
+7:[
+['acrosome','The sperm acrosome contains enzymes that help in:','fertilisation of the ovum','ATP production',['androgen synthesis','semen coagulation only'],'The cap-like acrosome contains fertilisation enzymes.'],
+['mitochondria','Numerous mitochondria occur in the sperm:','middle piece','head nucleus',['acrosome only','tail tip'],'Middle-piece mitochondria supply energy for tail movement.'],
+['fertility','For normal fertility, NCERT states at least this fraction should show vigorous motility:','40 per cent','4 per cent',['100 per cent','10 per cent'],'At least 40% should show vigorous motility; at least 60% should have normal form.'],
+['oogonia','New oogonia are added after birth:','no','continuously throughout life',['only after menopause','only during pregnancy'],'Oogonia form during fetal development; no more are added after birth.'],
+['primary-oocyte','Primary oocytes are arrested temporarily in:','prophase I','metaphase II',['anaphase I','mitotic telophase'],'Fetal oogonia enter meiosis and arrest in prophase I as primary oocytes.']],
+8:[
+['antrum','The fluid-filled cavity of a tertiary follicle is the:','antrum','acrosome',['ampulla','blastocoel'],'A tertiary follicle is characterised by its antrum.'],
+['unequal','Meiosis I of the primary oocyte produces:','a large secondary oocyte and a small first polar body','two equal ova',['four equal spermatids','one diploid ovum'],'Unequal cytokinesis preserves cytoplasm in the secondary oocyte.'],
+['zona','The membrane formed around the secondary oocyte is the:','zona pellucida','perimetrium',['chorion','endometrium'],'The secondary oocyte becomes surrounded by zona pellucida.'],
+['ovulation','Ovulation is the release of a secondary oocyte after rupture of the:','Graafian follicle','primary follicle',['corpus albicans','endometrium'],'The mature Graafian follicle ruptures during ovulation.'],
+['menarche','The first menstruation at puberty is called:','menarche','menopause',['parturition','lactation'],'Menarche marks the beginning of menstrual cycles at puberty.']]};
+const O=(id,text)=>({id,text}),put=(c,w,p)=>{let a=[...w];return ['A','B','C','D'].map(id=>O(id,id===p?c:a.shift()));},out=[],P1=['A','B','C','D','A'],P2=['B','C','D','A','B'],P3=['A','B','C','D','A'];
+for(const p of [5,6,7,8]){const f=R[p];f.forEach((x,i)=>{const a=`hr-p${p}-${x[0]}`,w=[x[3],...x[4]],n=f[(i+1)%5];out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L1-Q0${i+1}`,primaryPage:p,level:1,sourceAnchorIds:[a],stem:x[1],options:put(x[2],w,P1[i]),correctOptionId:P1[i],solution:x[5]});out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L2-Q0${i+1}`,primaryPage:p,level:2,sourceAnchorIds:[a],stem:`A learner selects “${x[3]}”. Which correction matches NCERT?`,options:put(x[2],w,P2[i]),correctOptionId:P2[i],solution:x[5]});out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L3-Q0${i+1}`,primaryPage:p,level:3,sourceAnchorIds:[a,`hr-p${p}-${n[0]}`],stem:`Which linked pair about “${x[1]}” is fully correct?`,options:put(`${x[5]} ${n[5]}`,[`${x[3]}; ${n[3]}`,`${x[3]}; ${n[2]}`,`${x[2]}; ${n[3]}`],P3[i]),correctOptionId:P3[i],solution:`Both statements follow NCERT page ${p}.`});});for(const l of [1,2,3]){const b=out.filter(q=>q.primaryPage===p&&q.level===l),target=l===1?20:15;for(let i=0;i<target-b.length;i++){const q=b[i%5],ans=q.options.find(o=>o.id===q.correctOptionId).text,pos=(l===2?['C','D','A','B']:['B','C','D','A'])[i%4];out.push({id:`C12B-02-P${String(p).padStart(2,'0')}-L${l}-R${String(i+1).padStart(2,'0')}`,primaryPage:p,level:l,derivedFrom:q.id,sourceAnchorIds:q.sourceAnchorIds,stem:`Which page-${p} question is answered most directly by “${ans}”?`,options:put(q.stem,b.filter(y=>y!==q).slice(0,3).map(y=>y.stem),pos),correctOptionId:pos,solution:q.solution});}}}
+window.NAXRA_HUMAN_QUESTIONS.push(...out);
+})();
