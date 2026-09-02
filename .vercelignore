@@ -1,0 +1,15 @@
+.git/
+.vercel/
+sources/
+audits/
+output/
+tmp/
+**/assets/**/rejected/
+assets/visual-notes/draft-batch-*/
+assets/visual-notes/samples/
+system/handwritten-image-prompts/
+tools/
+templates/
+scripts/
+*.md
+
